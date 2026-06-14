@@ -1,0 +1,11 @@
+# dev-only / internal — never publish
+xiaomo_ask.py
+xiaomo_copy.txt
+codex_audit.log
+AUDIT_CODEX.md
+dist/
+.wrangler/
+reports/
+_heartbeat.txt
+.DS_Store
+node_modules/
